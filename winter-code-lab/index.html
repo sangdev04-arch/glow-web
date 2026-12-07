@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Winter Code Lab in Gunjur | Glowberry Utopia</title>
+  <meta name="description" content="A four-day beginner coding workshop for Classes 5–10 in Gunjur, Bengaluru, 21–24 December 2026. Try Python, build a website and control a virtual robot with AI.">
+  <meta name="theme-color" content="#851c43">
+  <link rel="canonical" href="https://glowberryutopia.in/winter-code-lab/">
+  <link rel="icon" href="../assets/glowberry-logo-transparent.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Nunito:wght@700;800;900&amp;display=swap" rel="stylesheet">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Glowberry Utopia">
+  <meta property="og:title" content="Winter Code Lab · 21–24 December | Glowberry Utopia">
+  <meta property="og:description" content="Four days of Python, website building and AI for Classes 5–10. In person at Glowberry Utopia in Gunjur. ₹999 through 15 December.">
+  <meta property="og:url" content="https://glowberryutopia.in/winter-code-lab/">
+  <meta property="og:image" content="https://glowberryutopia.in/assets/winter-code-lab-flyer.webp">
+  <meta property="og:image:alt" content="Glowberry Utopia Winter Code Lab workshop flyer">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "@id": "https://glowberryutopia.in/winter-code-lab/#event",
+    "url": "https://glowberryutopia.in/winter-code-lab/",
+    "name": "Glowberry Utopia Winter Code Lab",
+    "description": "A four-day beginner coding workshop for Classes 5–10. Students try Python, build a portfolio website and use AI to move a virtual robot arm.",
+    "startDate": "2026-12-21T17:00:00+05:30",
+    "endDate": "2026-12-24",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "image": "https://glowberryutopia.in/assets/winter-code-lab-flyer.webp",
+    "organizer": {
+      "@type": "Organization",
+      "name": "Glowberry Utopia",
+      "url": "https://glowberryutopia.in/"
+    },
+    "location": {
+      "@type": "Place",
+      "name": "Glowberry Utopia Preschool & Daycare",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "214, Varthur Main Road, Vinayaka Nagar, Gunjur Post",
+        "addressLocality": "Bengaluru",
+        "addressRegion": "Karnataka",
+        "postalCode": "560087",
+        "addressCountry": "IN"
+      }
+    },
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Early-bird registration",
+        "price": 999,
+        "priceCurrency": "INR",
+        "validThrough": "2026-12-15",
+        "url": "https://forms.gle/1WXWnJSbDNazTNB76"
+      },
+      {
+        "@type": "Offer",
+        "name": "Regular registration",
+        "price": 1499,
+        "priceCurrency": "INR",
+        "validFrom": "2026-12-16",
+        "url": "https://forms.gle/1WXWnJSbDNazTNB76"
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --paper: #fffefa;
+      --cream: #fbf7ee;
+      --berry: #851c43;
+      --berry-dark: #671334;
+      --green: #2f553b;
+      --sage: #eef3ea;
+      --ink: #252d26;
+      --muted: #4f5b50;
+      --line: #deded3;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.6 'DM Sans', system-ui, sans-serif; }
+    :focus-visible { outline: 3px solid #987126; outline-offset: 4px; }
+    a { color: var(--berry-dark); text-underline-offset: .22em; }
+    h1, h2, h3, p { margin: 0; }
+    h1, h2, h3 { color: var(--green); font-family: 'Nunito', system-ui, sans-serif; font-weight: 800; line-height: 1.12; }
+    h1 { font-size: clamp(2.9rem, 7vw, 5rem); letter-spacing: -.045em; }
+    h1 span { white-space: nowrap; }
+    h2 { font-size: clamp(1.8rem, 3.6vw, 2.6rem); letter-spacing: -.025em; }
+    h3 { font-size: 1.28rem; }
+    p, address { color: var(--muted); }
+    address { font-style: normal; }
+    .wrap { width: min(69rem, calc(100% - 3rem)); margin-inline: auto; }
+    .skip { position: absolute; z-index: 1; padding: .5rem 1rem; background: white; transform: translateY(-130%); }
+    .skip:focus { transform: translateY(0); }
+    header, footer { border-bottom: 1px solid var(--line); }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; min-height: 4.75rem; gap: 1rem; }
+    .brand { display: inline-flex; align-items: center; gap: .55rem; color: var(--green); font-family: 'Nunito', system-ui, sans-serif; font-weight: 900; text-decoration: none; }
+    .brand img { display: block; width: 3.35rem; height: auto; }
+    .schedule-link { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+    .hero { padding-block: clamp(2.1rem, 5.5vw, 4.5rem); background: var(--cream); }
+    .hero-grid, .venue-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); align-items: center; gap: clamp(1.5rem, 5vw, 4.25rem); }
+    .where { margin-bottom: .45rem; color: var(--berry-dark); font-weight: 700; }
+    .intro { max-width: 46ch; margin-top: .75rem; font-size: 1.09rem; }
+    .facts { display: flex; flex-wrap: wrap; gap: .45rem; padding: 0; margin: 1rem 0 0; list-style: none; }
+    .facts li { padding: .24rem .62rem; border-radius: .45rem; background: var(--sage); color: var(--green); font-weight: 700; }
+    .price { margin-top: 1.15rem; }
+    .price strong { margin-right: .25rem; color: var(--berry-dark); font-size: 1.4rem; }
+    .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem 1rem; margin-top: 1rem; }
+    .button { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: .55rem 1.1rem; border: 1px solid var(--berry); border-radius: .6rem; color: white; background: var(--berry); text-decoration: none; font-weight: 700; }
+    .button:hover { background: var(--berry-dark); }
+    .button.secondary { color: var(--berry-dark); background: transparent; }
+    .button.secondary:hover { background: #f8edf0; }
+    .actions > a:not(.button) { padding-block: .45rem; font-weight: 700; }
+    .art { position: relative; overflow: hidden; aspect-ratio: 1.92; border-radius: 1.1rem; background: #ece3d3; }
+    .art img { position: absolute; inset: 0 0 auto auto; display: block; width: 175%; height: auto; }
+    .art + p { margin-top: .6rem; font-size: .92rem; text-align: right; }
+    .section { padding-block: clamp(2.2rem, 5vw, 4rem); }
+    .section h2 + p, .venue address { margin-top: .6rem; }
+    .schedule { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .85rem; padding: 0; margin: 1.25rem 0 0; list-style: none; }
+    .schedule li { padding: 1rem; border: 1px solid var(--line); border-radius: .75rem; background: var(--paper); }
+    .schedule time { display: block; margin-bottom: .38rem; color: var(--berry-dark); font-size: .85rem; font-weight: 700; }
+    .schedule p { margin-top: .45rem; }
+    .take-home { margin-top: 1.15rem; }
+    .venue { background: var(--sage); }
+    .venue-grid { align-items: start; }
+    .venue-grid p { max-width: 47ch; }
+    footer { padding-block: 1.1rem; border-top: 1px solid var(--line); border-bottom: 0; }
+    @media (max-width: 760px) {
+      .hero-grid, .venue-grid { grid-template-columns: 1fr; }
+      .schedule { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 460px) {
+      .wrap { width: calc(100% - 2rem); }
+      .schedule { grid-template-columns: 1fr; }
+      .art + p { text-align: left; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap header-inner">
+      <a class="brand" href="../"><img src="../assets/glowberry-logo-transparent.webp" width="440" height="394" alt="">Glowberry Utopia</a>
+      <a class="schedule-link" href="#schedule-title">Workshop schedule</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="title">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="where">A holiday coding workshop in Gunjur, Bengaluru</p>
+          <h1 id="title">Winter <span>Code Lab</span></h1>
+          <p class="intro">Write your first Python program, build a website and use AI to make a virtual robot arm move. No coding experience needed.</p>
+          <ul class="facts" aria-label="Workshop details">
+            <li><time datetime="2026-12-21">21</time>–<time datetime="2026-12-24">24 December 2026</time></li>
+            <li><time datetime="17:00">5 pm</time> onwards</li>
+            <li>Classes 5–10</li>
+          </ul>
+          <p class="price"><strong>₹999</strong> through <time datetime="2026-12-15">15 December</time> · ₹1,499 regular</p>
+          <div class="actions">
+            <a class="button" href="https://forms.gle/1WXWnJSbDNazTNB76">Register for Winter Code Lab</a>
+            <a href="https://wa.me/918638795925?text=Hi%20Glowberry%20Utopia%2C%20I%27d%20like%20to%20ask%20about%20Winter%20Code%20Lab.">Ask on WhatsApp</a>
+          </div>
+        </div>
+        <div>
+          <div class="art">
+            <img src="../assets/winter-code-lab-flyer.webp" width="1400" height="1979" alt="" fetchpriority="high">
+          </div>
+          <p><a href="../assets/winter-code-lab-flyer.webp">View the full workshop flyer</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section" aria-labelledby="schedule-title">
+      <h2 id="schedule-title">What students will build</h2>
+      <p>Bring your own laptop. Each batch has up to 8 students.</p>
+      <ol class="schedule">
+        <li>
+          <time datetime="2026-12-21">21 December</time>
+          <h3>First steps in Python</h3>
+          <p>Write a first Python program and explore simple AI demos.</p>
+        </li>
+        <li>
+          <time datetime="2026-12-22">22 December</time>
+          <h3>Build a portfolio website</h3>
+          <p>Create a personal website and customise its photos and colours.</p>
+        </li>
+        <li>
+          <time datetime="2026-12-23">23 December</time>
+          <h3>Make a virtual robot move</h3>
+          <p>Type a command and watch the virtual robot arm respond.</p>
+        </li>
+        <li>
+          <time datetime="2026-12-24">24 December</time>
+          <h3>Show what you built</h3>
+          <p>Demo your portfolio and AI-powered virtual robot arm.</p>
+        </li>
+      </ol>
+      <p class="take-home">Students take home a certificate of completion and an NFC sticker that opens their portfolio.</p>
+    </section>
+
+    <section class="section venue" aria-labelledby="venue-title">
+      <div class="wrap venue-grid">
+        <div>
+          <h2 id="venue-title">Find us in Gunjur</h2>
+          <address>Glowberry Utopia Preschool &amp; Daycare<br>214, Varthur Main Road, Vinayaka Nagar, Gunjur Post, Bengaluru 560087. Near Prestige Lakeside Habitat.</address>
+          <div class="actions">
+            <a class="button secondary" href="https://maps.app.goo.gl/ZkY9WPReGcZAu4b8A">Get directions</a>
+            <a href="tel:+918210496332">Call +91 82104 96332</a>
+          </div>
+        </div>
+        <div>
+          <h2>Live Q&amp;A for families</h2>
+          <p>Meet the founder of padho.ai, an IIT Kanpur alumnus with over eight years of experience. Parents are welcome to join the Q&amp;A.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap"><a href="../">Glowberry Utopia Preschool &amp; Daycare</a></div>
+  </footer>
+</body>
+</html>
