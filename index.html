@@ -150,6 +150,10 @@ address { font-style: normal; }
 .btn-outline { color: var(--berry); background: transparent; border-color: #b38c99; }
 .btn-outline:hover { background: #f8edf0; border-color: var(--berry); }
 .text-link { display: inline-flex; align-items: center; gap: 8px; color: var(--berry); font-weight: 700; }
+.workshop-notice { padding-block: 16px; border-block: 1px solid var(--line); background: #f8edf0; }
+.workshop-notice .container { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 24px; }
+.workshop-notice h2 { color: var(--berry-dark); font-size: 1.2rem; letter-spacing: 0; }
+.workshop-notice p { margin-top: 3px; }
 .text-link:hover { color: var(--berry-dark); }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; }
 
@@ -507,6 +511,15 @@ dialog::backdrop { background: #17231bc9; }
   <a href="#lkg" data-program-link>LKG</a>
   <a href="#ukg" data-program-link>UKG</a>
 </nav>
+</section>
+<section class="workshop-notice" aria-labelledby="winter-code-lab-title">
+  <div class="container">
+    <div>
+      <h2 id="winter-code-lab-title">Winter Code Lab</h2>
+      <p>21–24 December 2026 · Beginner coding workshop for Classes 5–10 in Gunjur</p>
+    </div>
+    <a class="btn btn-berry" href="winter-code-lab/">Workshop details &amp; registration <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+  </div>
 </section>
 <nav class="school-highlights" aria-label="School highlights">
   <div class="container highlight-grid">
